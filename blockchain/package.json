@@ -1,0 +1,14 @@
+{
+  "name": "evoting-blockchain",
+  "version": "1.0.0",
+  "description": "Blockchain backend for Secure E-Voting System",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy": "npx hardhat run scripts/deploy.js --network ganache"
+  },
+  "dependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "ethers": "^6.8.1",
+    "dotenv": "^16.3.1"
+  }
+}

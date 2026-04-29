@@ -3,7 +3,7 @@
     {
       "candidate_full_name": "Arun Candidate",
       "party": "BJP",
-      "votes": 4
+      "votes": 3
     },
     {
       "candidate_full_name": "Rohit Candidate",
@@ -30,14 +30,14 @@
     {
       "candidate_full_name": "Kiran Candidate",
       "party": "Congress",
-      "votes": 4
+      "votes": 3
     }
   ],
   "23": [
     {
       "candidate_full_name": "Deepak Candidate",
       "party": "AAP",
-      "votes": 4
+      "votes": 3
     },
     {
       "candidate_full_name": "Harish Candidate",

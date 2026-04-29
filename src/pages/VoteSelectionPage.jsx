@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from "react";
 import candidatesData from "../data/candidates.json";
 import VerifierDashboard from "./VerifierDashboard";
+import { saveVote } from "../voteStore";
+
 
 export default function VoteSelectionPage() {
   const [selected, setSelected] = useState(null);
@@ -32,12 +34,18 @@ export default function VoteSelectionPage() {
   const finalCandidates = [...candidates, NOTA];
 
   const submitVote = () => {
-    setSubmitted(true);
-    // Replace with actual submission logic here if needed
-    setTimeout(() => {
-      setRedirect(true); 
-    }, 2500 );
-  };
+  const selectedCandidate = finalCandidates[selected];
+
+  // SAVE VOTE GLOBALLY
+  saveVote({
+    ward_number: wardNumber,
+    candidate_name: selectedCandidate.full_name,
+  });
+
+  setSubmitted(true);
+  setTimeout(() => setRedirect(true), 2500);
+};
+
 
   if(redirect) return <VerifierDashboard />;
 
